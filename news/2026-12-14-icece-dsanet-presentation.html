@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DSANet Presented at ICECE 2026 | CIMILab News</title>
+    <meta name="description"
+        content="CIMILab presented 'DSANet: A Grid-Search Optimized Heterogeneous Ensemble for Ischemic Stroke Lesion Segmentation' at ICECE 2026." />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="DSANet Presented at ICECE 2026 | CIMILab" />
+    <meta property="og:description"
+        content="Our work on grid-search optimized heterogeneous 3D ensemble segmentation for ischemic stroke lesions was presented at ICECE 2026." />
+    <link rel="icon" href="../images/cimilab_icon.png" type="image/png" />
+    <link rel="stylesheet" href="../assets/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { corePlugins: { preflight: false } }</script>
+    <style>
+        @keyframes badge-pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, .45); }
+            50% { box-shadow: 0 0 0 8px rgba(16, 185, 129, 0); }
+        }
+
+        .presented-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: linear-gradient(135deg, #10B981, #3B82F6);
+            color: #fff;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            padding: 0.3rem 0.9rem;
+            border-radius: 999px;
+            animation: badge-pulse 2.2s ease-in-out infinite;
+        }
+
+        .figure-img {
+            width: 100%;
+            border-radius: 12px;
+            border: 1.5px solid var(--border);
+            background: #fff;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, .35);
+            transition: transform .3s ease, box-shadow .3s ease;
+            display: block;
+        }
+
+        .figure-img:hover {
+            transform: scale(1.01);
+            box-shadow: 0 14px 48px rgba(0, 0, 0, .5);
+        }
+
+        .info-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            padding: 0.3rem 0.75rem;
+            border-radius: 999px;
+        }
+
+        .cta-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: var(--accent);
+            text-decoration: none;
+            padding: 0.6rem 1.25rem;
+            border: 1.5px solid var(--accent);
+            border-radius: 8px;
+            transition: background .2s ease, color .2s ease;
+        }
+
+        .cta-link:hover {
+            background: var(--accent);
+            color: #fff;
+        }
+
+        .section-label {
+            font-size: 0.7rem;
+            font-weight: 800;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--text-faint);
+            margin-bottom: 0.6rem;
+        }
+
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 0.85rem;
+            margin-top: 1.25rem;
+        }
+
+        .metric-box {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 0.9rem 1rem;
+            text-align: center;
+        }
+
+        .metric-val {
+            font-size: 1.35rem;
+            font-weight: 800;
+            color: var(--accent);
+            letter-spacing: -0.02em;
+        }
+
+        .metric-lbl {
+            font-size: 0.72rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-top: 0.2rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header id="site-header">
+        <div class="container">
+            <nav class="nav-inner">
+                <a href="../index.html" class="brand-logo">
+                    <div class="brand-icon"><img src="../images/cimilab_icon.png" alt="CIMILab" /></div>
+                    <div>
+                        <div class="brand-name">CIMI<span>Lab</span></div>
+                        <div class="brand-sub">Univ. of Missouri &middot; MUIDSI</div>
+                    </div>
+                </a>
+                <div class="desktop-nav">
+                    <a href="../about.html" class="nav-link">About</a>
+                    <a href="../research.html" class="nav-link">Research</a>
+                    <a href="../projects.html" class="nav-link">Projects</a>
+                    <a href="../publications.html" class="nav-link">Publications</a>
+                    <a href="../people.html" class="nav-link">People</a>
+                    <a href="../news.html" class="nav-link active">News</a>
+                    <a href="../resources.html" class="nav-link">Resources</a>
+                    <a href="../join-us.html" class="btn btn-primary btn-sm" style="margin-left:0.75rem;">Join Us</a>
+                </div>
+                <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle menu">
+                    <svg class="icon-menu" viewBox="0 0 24 24">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                    <svg class="icon-close" viewBox="0 0 24 24" style="display:none;">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </nav>
+        </div>
+        <nav id="mobile-menu">
+            <a href="../index.html" class="mobile-nav-link">Home</a>
+            <a href="../about.html" class="mobile-nav-link">About</a>
+            <a href="../research.html" class="mobile-nav-link">Research</a>
+            <a href="../projects.html" class="mobile-nav-link">Projects</a>
+            <a href="../publications.html" class="mobile-nav-link">Publications</a>
+            <a href="../people.html" class="mobile-nav-link">People</a>
+            <a href="../news.html" class="mobile-nav-link active">News <span class="mobile-nav-dot"></span></a>
+            <a href="../resources.html" class="mobile-nav-link">Resources</a>
+            <a href="../join-us.html" class="mobile-nav-link">Join Us</a>
+            <a href="../contact.html" class="mobile-nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <div class="page-top">
+
+        <!-- PAGE HEADER -->
+        <section class="section" style="padding-bottom:2rem;">
+            <div class="container" style="max-width:860px;">
+                <a href="../news.html"
+                    style="display:inline-flex;align-items:center;gap:0.4rem;font-size:0.8rem;color:var(--text-muted);text-decoration:none;margin-bottom:1.5rem;">
+                    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" viewBox="0 0 24 24">
+                        <line x1="19" y1="12" x2="5" y2="12" />
+                        <polyline points="12 19 5 12 12 5" />
+                    </svg>
+                    Back to News
+                </a>
+
+                <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.25rem;flex-wrap:wrap;">
+                    <span class="presented-badge">&#127891; Presented at ICECE 2026</span>
+                    <span
+                        style="font-size:0.72rem;font-weight:700;padding:0.2rem 0.65rem;border-radius:6px;text-transform:uppercase;background:rgba(245,158,11,0.15);color:#F59E0B;">Publication</span>
+                    <span style="color:var(--text-muted);font-size:0.85rem;">December 2026</span>
+                </div>
+
+                <h1
+                    style="font-size:clamp(1.6rem,4vw,2.6rem);font-weight:800;letter-spacing:-0.035em;line-height:1.25;margin-bottom:1rem;">
+                    CIMILab Presents DSANet at ICECE 2026
+                </h1>
+                <p style="font-size:1.05rem;color:var(--text-secondary);line-height:1.7;margin-bottom:1.75rem;">
+                    We recently presented our latest work on resource-efficient 3D ischemic stroke lesion segmentation
+                    &mdash; <strong>DSANet</strong> &mdash; at the International Conference on Electrical and Computer
+                    Engineering (ICECE 2026).
+                </p>
+
+                <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+                    <span class="info-pill">
+                        <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="12" y1="8" x2="12" y2="12" />
+                            <line x1="12" y1="16" x2="12.01" y2="16" />
+                        </svg>
+                        ICECE 2026
+                    </span>
+                    <span class="info-pill">
+                        <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"
+                            viewBox="0 0 24 24">
+                            <rect x="3" y="4" width="18" height="18" rx="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                        December 2026
+                    </span>
+                    <span class="info-pill">
+                        ISLES 2022 Benchmark
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAIN CONTENT -->
+        <section class="section" style="padding-top:0;">
+            <div class="container" style="max-width:860px;display:flex;flex-direction:column;gap:2rem;">
+
+                <!-- End-to-End Pipeline Diagram (ARC) -->
+                <div class="card" style="padding:1.5rem;">
+                    <p class="section-label">End-to-End Pipeline &mdash; Figure 1</p>
+                    <a href="../images/Publication/isles-arc.png" target="_blank" rel="noopener"
+                        title="View full-size pipeline diagram">
+                        <img src="../images/Publication/isles-arc.png"
+                            alt="End-to-end DSANet pipeline for multimodal MRI stroke lesion segmentation"
+                            class="figure-img" />
+                    </a>
+                    <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.5;">
+                        <strong>End-to-end DSANet pipeline:</strong> Multimodal MRI (FLAIR, DWI, ADC) from ISLES 2022 is
+                        resampled, Z-score normalized, and stacked into a 3-channel 3D volume, segmented in parallel by
+                        DERNet, SegResNet, and Attention U-Net, calibrated via constrained grid search, and evaluated on
+                        the test set.
+                    </p>
+                </div>
+
+                <!-- Network Architecture Diagram (NETWORK) -->
+                <div class="card" style="padding:1.5rem;">
+                    <p class="section-label">Network Architecture &mdash; Figure 2</p>
+                    <a href="../images/Publication/isles-network.png" target="_blank" rel="noopener"
+                        title="View full-size network architecture diagram">
+                        <img src="../images/Publication/isles-network.png"
+                            alt="Overview of the DSANet heterogeneous 3D ensemble architecture"
+                            class="figure-img" />
+                    </a>
+                    <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.5;">
+                        <strong>Overview of the DSANet framework:</strong> Three complementary 3D branches &mdash; our
+                        custom 2.78M-parameter <em>DERNet</em> (with LSC blocks, BiMambaSim bottleneck, and BAGF skip
+                        gates), <em>SegResNet</em>, and <em>Attention U-Net</em> &mdash; produce probability maps fused
+                        via constrained grid-search weights and calibrated threshold (<em>t* = 0.45</em>).
+                    </p>
+                </div>
+
+                <!-- About the Paper -->
+                <div class="card" style="padding:2rem 2.5rem;">
+                    <p class="section-label">About the Paper</p>
+                    <h2
+                        style="font-size:1.25rem;font-weight:800;letter-spacing:-0.02em;margin-bottom:0.65rem;color:var(--text-primary);">
+                        DSANet: A Grid-Search Optimized Heterogeneous Ensemble for Ischemic Stroke Lesion Segmentation
+                    </h2>
+                    <p style="font-size:0.88rem;color:var(--text-muted);margin-bottom:1.25rem;">
+                        Prosenjit Mondol &nbsp;&middot;&nbsp; Deblina Mazumder Setu &nbsp;&middot;&nbsp; Samrat Kumar Dey &nbsp;&middot;&nbsp; Arpita Howlader &nbsp;&middot;&nbsp; Tania Islam
+                    </p>
+                    <div style="font-size:1rem;line-height:1.8;color:var(--text-secondary);">
+                        <p>
+                            Accurate segmentation of ischemic stroke lesions from multimodal MRI (FLAIR, DWI, and ADC) is
+                            critical for timely clinical decision-making, yet high-performing multi-model ensembles often
+                            require heavy multi-GPU infrastructure. <strong>DSANet</strong> bridges this gap by pairing
+                            three complementary 3D architectures trainable on a single standard GPU using 64&sup3;
+                            patching, Automatic Mixed Precision (AMP), and gradient accumulation.
+                        </p>
+                        <p style="margin-top:1rem;">
+                            Rather than relying on uniform voting or extra trainable meta-learners, DSANet formulates
+                            ensemble fusion as a zero-parameter constrained grid search over branch weights and the
+                            binarization threshold on the validation set, followed by axis-flipped test-time augmentation
+                            (TTA), sequential branch offloading, and morphological post-processing.
+                        </p>
+                    </div>
+
+                    <div class="metric-grid">
+                        <div class="metric-box">
+                            <div class="metric-val">0.8780</div>
+                            <div class="metric-lbl">Micro DSC</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-val">0.9279</div>
+                            <div class="metric-lbl">Recall</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-val">0.88 GB</div>
+                            <div class="metric-lbl">Inference VRAM</div>
+                        </div>
+                        <div class="metric-box">
+                            <div class="metric-val">3.40 s</div>
+                            <div class="metric-lbl">Latency / Scan</div>
+                        </div>
+                    </div>
+
+                    <div
+                        style="margin-top:1.75rem;padding-top:1.5rem;border-top:1px solid var(--border);display:flex;gap:1rem;flex-wrap:wrap;">
+                        <a href="../projects/dsanet-isles.html" class="cta-link">
+                            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" viewBox="0 0 24 24">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                <polyline points="14 2 14 8 20 8" />
+                            </svg>
+                            Project Details
+                        </a>
+                        <a href="https://github.com/CIMILab/StrokeDSANet_ISLES22" target="_blank" rel="noopener noreferrer" class="cta-link">
+                            <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85.004 1.7.115 2.5.337 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z" />
+                            </svg>
+                            Code Repository
+                        </a>
+                        <a href="../publications.html" class="cta-link">
+                            All Publications &rarr;
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tags -->
+                <div style="display:flex;flex-wrap:wrap;gap:0.4rem;">
+                    <span class="tag">icece-2026</span>
+                    <span class="tag">dsanet</span>
+                    <span class="tag">isles-2022</span>
+                    <span class="tag">ischemic-stroke</span>
+                    <span class="tag">3d-segmentation</span>
+                    <span class="tag">ensemble-learning</span>
+                    <span class="tag">medical-imaging</span>
+                    <span class="tag">resource-constrained-ai</span>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <!-- FOOTER -->
+    <footer style="background:var(--bg-void);border-top:1px solid var(--border);">
+        <div class="container"
+            style="padding:2.5rem 1.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
+            <p style="color:var(--text-faint);font-size:0.78rem;">&copy; 2026 CIMILab &middot; University of Missouri</p>
+            <div style="display:flex;gap:1.25rem;">
+                <a href="../index.html" class="footer-text-link">Home</a>
+                <a href="../news.html" class="footer-text-link">News</a>
+                <a href="../contact.html" class="footer-text-link">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/nav.js"></script>
+</body>
+
+</html>
